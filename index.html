@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liberation War Archive</title>
+
+    <!-- Tailwind CSS + DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-gray-100 text-base-content">
+    <!-- Navbar -->
+    <header class="navbar bg-green-600 shadow-md px-5 md:px-12">
+      <div class="navbar-start">
+        <a class="btn btn-ghost normal-case text-xl font-bold"
+          >Liberation War Archive</a
+        >
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li>
+            <a href="index.html" class="hover:text-primary menu-active">Home</a>
+          </li>
+          <li>
+            <a href="documents.html" class="hover:text-primary">Documents</a>
+          </li>
+          <li>
+            <a href="interviews.html" class="hover:text-primary">Interviews</a>
+          </li>
+          <li>
+            <a href="photographs.html" class="hover:text-primary"
+              >Photographs</a
+            >
+          </li>
+          <li>
+            <a href="contact-us.html" class="hover:text-primary">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+      <div class="navbar-end lg:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-200 rounded-box w-52"
+          >
+            <li>
+              <a href="index.html" class="hover:text-primary menu-active"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="documents.html" class="hover:text-primary">Documents</a>
+            </li>
+            <li>
+              <a href="interviews.html" class="hover:text-primary"
+                >Interviews</a
+              >
+            </li>
+            <li>
+              <a href="photographs.html" class="hover:text-primary"
+                >Photographs</a
+              >
+            </li>
+            <li>
+              <a href="contact-us.html" class="hover:text-primary"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Placeholder -->
+    <section
+      class="hero min-h-[80vh]"
+      style="background-image: url('images/hero.png')"
+    >
+      <div class="hero-overlay bg-black/60 bg-opacity-20"></div>
+      <div class="hero-content text-center text-neutral-content">
+        <div class="max-w-2xl">
+          <h1 class="mb-5 text-4xl md:text-5xl font-bold text-white">
+            The Liberation War Archive
+          </h1>
+          <p class="mb-5 text-lg md:text-xl text-gray-200">
+            A digital repository preserving the memories, documents, and stories
+            of the 1971 Liberation War — a defining moment in Bangladesh’s
+            struggle for independence and identity. Explore the courage,
+            sacrifice, and resilience that shaped a nation’s history.
+          </p>
+          <a href="#documents" class="btn bg-green-800">Explore the Archive</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- fetured section start -->
+    <section class="bg-gray-100">
+      <div class="container mx-auto py-16 px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-8">
+          <div class="max-w-lg">
+            <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+              About Us
+            </h2>
+            <p class="mt-4 text-gray-600 text-lg">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed quis
+              eros at lacus feugiat hendrerit sed ut tortor. Suspendisse et
+              magna quis elit efficitur consequat. Mauris eleifend velit a
+              pretium iaculis. Donec sagittis velit et magna euismod, vel
+              aliquet nulla malesuada. Nunc pharetra massa lectus, a fermentum
+              arcu volutpat vel.
+            </p>
+            <div class="mt-8">
+              <a href="#" class="text-blue-500 hover:text-blue-600 font-medium"
+                >Learn more about us <span class="ml-2">&#8594;</span></a
+              >
+            </div>
+          </div>
+          <div class="mt-12 md:mt-0">
+            <img
+              src="/images/about.png"
+              alt="About Us Image"
+              class="object-cover rounded-lg shadow-md"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- fetured section end -->
+
+    <!-- document section start -->
+    <section id="documents" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">
+          Historical Documents
+        </h2>
+        <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
+          Static catalog of documents related to the Liberation War. Click a
+          category to filter, then click a document to see details.
+        </p>
+
+        <div class="gap-6">
+          <!-- Categories (top) -->
+          <div class="bg-white p-4 rounded shadow-sm flex justify-center">
+            <ul id="categoryList" class="flex align-items-center">
+              <li>
+                <button
+                  data-cat="all"
+                  class="w-full text-left px-3 py-2 rounded bg-green-600 text-white"
+                >
+                  All
+                </button>
+              </li>
+              <li>
+                <button
+                  data-cat="treaty"
+                  class="w-full text-left px-3 py-2 rounded hover:bg-green-50"
+                >
+                  Treaties
+                </button>
+              </li>
+              <li>
+                <button
+                  data-cat="declaration"
+                  class="w-full text-left px-3 py-2 rounded hover:bg-green-50"
+                >
+                  Declarations
+                </button>
+              </li>
+              <li>
+                <button
+                  data-cat="correspondence"
+                  class="w-full text-left px-3 py-2 rounded hover:bg-indigo-50"
+                >
+                  Correspondence
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Document list (bottom) -->
+          <div class="mt-10">
+            <div id="docsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <!-- Document cards: use data-type to filter and data-* for details -->
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="treaty"
+                data-title="Indo-Bangladesh Friendship Treaty"
+                data-desc="Signed in 1972, it established cooperation and mutual support between India and Bangladesh."
+                data-pub="Ministry of Foreign Affairs, 1972"
+                data-source="National Archives of Bangladesh"
+              >
+                <h4 class="font-semibold text-lg">Geneva Agreement Draft</h4>
+                <p class="text-sm text-gray-600 mt-2">Declaration — 1961</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="treaty"
+                data-title="Geneva Agreement Draft"
+                data-desc="Draft outlining humanitarian support and post-war relief proposed to international bodies."
+                data-pub="Geneva Conference Records, 1972"
+                data-source="UN Historical Collection"
+              >
+                <h4 class="font-semibold text-lg">Geneva Agreement Draft</h4>
+                <p class="text-sm text-gray-600 mt-2">Treaty (Draft) — 1972</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="declaration"
+                data-title="Proclamation of Independence"
+                data-desc="Issued on March 26, 1971, announcing Bangladesh’s independence from Pakistan."
+                data-pub="Mujibnagar Government, 1971"
+                data-source="Liberation War Museum Archives"
+              >
+                <h4 class="font-semibold text-lg">
+                  Field Command Correspondence
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Declaration — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="declaration"
+                data-title="Mujibnagar Declaration"
+                data-desc="Statement establishing the provisional government of Bangladesh during the war."
+                data-pub="Mujibnagar Secretariat, 1971"
+                data-source="National Library of Bangladesh"
+              >
+                <h4 class="font-semibold text-lg">
+                  Field Command Correspondence
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Declaration — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="correspondence"
+                data-title="Letter from Tajuddin Ahmad to Indira Gandhi"
+                data-desc="A communication seeking international assistance and diplomatic recognition for Bangladesh."
+                data-pub="Mujibnagar Government Records, 1971"
+                data-source="Indian National Archives"
+              >
+                <h4 class="font-semibold text-lg">
+                  Letter: Tajuddin Ahmad → Indira Gandhi
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Correspondence — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="correspondence"
+                data-title="Field Command Correspondence"
+                data-desc="Exchange of strategic reports among Mukti Bahini commanders during the war effort."
+                data-pub="Sector Command Records, 1971"
+                data-source="Bangladesh War Records Division"
+              >
+                <h4 class="font-semibold text-lg">
+                  Field Command Correspondence
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Correspondence — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+            </div>
+
+            <!-- Detail panel -->
+            <div
+              id="detailPanel"
+              class="mt-6 bg-white p-5 rounded shadow hidden"
+            >
+              <h4 class="font-semibold text-lg">
+                Field Command Correspondence
+              </h4>
+              <p id="detailDesc" class="text-gray-700 mb-3"></p>
+              <p class="text-sm text-gray-600">
+                <strong>Publication:</strong> <span id="detailPub"></span>
+              </p>
+              <p class="text-sm text-gray-600">
+                <strong>Source:</strong> <span id="detailSource"></span>
+              </p>
+              <div class="mt-4">
+                <button
+                  id="closeDetail"
+                  class="px-3 py-1 rounded bg-gray-100 hover:bg-gray-200"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- document section end -->
+
+    <!-- Detail panel -->
+    <div id="detailPanel" class="mt-6 bg-white p-5 rounded shadow hidden">
+      <h4 id="detailTitle" class="font-semibold text-lg"></h4>
+      <p id="detailDesc" class="text-gray-700 mb-3"></p>
+      <p class="text-sm text-gray-600">
+        <strong>Publication:</strong> <span id="detailPub"></span>
+      </p>
+      <p class="text-sm text-gray-600">
+        <strong>Source:</strong> <span id="detailSource"></span>
+      </p>
+      <div class="mt-4">
+        <button
+          id="closeDetail"
+          class="px-3 py-1 rounded bg-gray-100 hover:bg-gray-200"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+    <!-- intervies section start -->
+    <section id="interviews" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">Interviews Archive</h2>
+        <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+          A collection of recorded interviews with freedom fighters, medical
+          volunteers, and citizens who experienced the Bangladesh Liberation War
+          firsthand. These testimonies preserve the memories and emotions of
+          1971.
+        </p>
+
+        <!-- Interview Cards Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Interview 1 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Col. (Retd) Shamsul Alam</h3>
+              <p class="text-sm text-gray-600">
+                Sector Commander, Mukti Bahini
+              </p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Recounts early resistance operations, leadership challenges, and
+                coordination with allied forces during the Liberation War.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 2 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Dr. Nilima Rahman</h3>
+              <p class="text-sm text-gray-600">Medical Volunteer, 1971</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Shares her experiences of providing aid to wounded civilians and
+                refugees during the war, highlighting women’s contributions.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 3 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Ayesha Begum</h3>
+              <p class="text-sm text-gray-600">War Witness, Dhaka</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Describes her family’s struggle during the Dhaka curfew and how
+                communities came together to protect one another.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 4 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Lt. Faruq Ahmed</h3>
+              <p class="text-sm text-gray-600">Mukti Bahini Fighter</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Discusses field strategies and recounts key battles fought in
+                Sylhet sector during the Liberation War.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 5 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/9JK50h3ucyc"
+                title="The Bangladesh Liberation War"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Prof. Hasan Ali</h3>
+              <p class="text-sm text-gray-600">Historian</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Provides an academic reflection on the social and political
+                dynamics that shaped the independence movement of Bangladesh.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 6 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                title="Major Khaled Mosharraf Interview"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Major Khaled Mosharraf</h3>
+              <p class="text-sm text-gray-600">Freedom Fighter & Commander</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Talks about the tactical decisions and leadership
+                responsibilities during critical phases of the Liberation War.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- intervies section end -->
+
+    <!-- photograp section start -->
+    <section id="photographs" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">Photographs Gallery</h2>
+        <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+          A curated collection of photographs capturing the spirit, struggle,
+          and resilience of the people during the Bangladesh Liberation War of
+          1971.
+        </p>
+
+        <!-- Gallery Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Photo 1 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-1.png"
+                alt="Mukti Bahini fighters preparing for battle"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-indigo-100 text-indigo-700 px-2 py-1 rounded"
+                >Event</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Mukti Bahini Fighters</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Freedom fighters preparing for battle, 1971.
+              </p>
+              <a
+                href="/images/gallery-1.png"
+                download
+                target="_blank"
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 2 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-2.png"
+                alt="Refugee camp in India during 1971"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded"
+                >Location</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Refugee Camp in India</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Bangladeshi refugees seeking shelter across the border.
+              </p>
+              <a
+                href="/images/gallery-2.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 3 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-3.png"
+                alt="Proclamation of Independence document"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-yellow-100 text-yellow-700 px-2 py-1 rounded"
+                >Theme</span
+              >
+              <h3 class="text-lg font-semibold mt-2">
+                Proclamation of Independence
+              </h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Official document announcing Bangladesh's independence.
+              </p>
+              <a
+                href="/images/gallery-3.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 4 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-4.png"
+                alt="Aftermath of war in Dhaka"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs bg-red-100 text-red-700 px-2 py-1 rounded"
+                >Event</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Aftermath in Dhaka</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Scenes of devastation and recovery after the war ended.
+              </p>
+              <a
+                href="/images/gallery-4.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 5 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-5.png"
+                alt="Public march in 1971"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded"
+                >Theme</span
+              >
+              <h3 class="text-lg font-semibold mt-2">March for Freedom</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Mass movement showing unity and determination before
+                independence.
+              </p>
+              <a
+                href="/images/gallery-5.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 6 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-6.png"
+                alt="Flag hoisting in 1971"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded"
+                >Location</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Flag Hoisting Ceremony</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Raising the national flag after the declaration of independence.
+              </p>
+              <a
+                href="/images/gallery-6.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- photograp section end -->
+
+    <!-- contact section start -->
+    <section id="contact" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">Contact Us</h2>
+        <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+          We welcome inquiries, feedback, and contributions to the Liberation
+          War Archive. Please fill out the form below or reach out through the
+          provided contact details.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-10">
+          <!-- Contact Form -->
+          <div class="bg-white shadow-lg rounded-lg p-6">
+            <form enctype="multipart/form-data" class="space-y-5">
+              <!-- Name -->
+              <div>
+                <label
+                  for="name"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your full name"
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label
+                  for="email"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                />
+              </div>
+
+              <!-- Subject -->
+              <div>
+                <label
+                  for="subject"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Subject</label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Subject of your message"
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                />
+              </div>
+
+              <!-- Message -->
+              <div>
+                <label
+                  for="message"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Message</label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                ></textarea>
+              </div>
+
+              <!-- File Upload -->
+              <div>
+                <label
+                  for="file"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Upload Files (optional)</label
+                >
+                <input
+                  type="file"
+                  id="file"
+                  name="file"
+                  class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm cursor-pointer file:mr-3 file:py-2 file:px-4 file:rounded file:border-0 file:text-sm file:font-semibold file:bg-green-600 file:text-white hover:file:bg-green-700"
+                />
+                <p class="text-xs text-gray-500 mt-1">
+                  You can upload documents or photographs to contribute to the
+                  archive.
+                </p>
+              </div>
+
+              <!-- Submit Button -->
+              <div>
+                <button
+                  type="submit"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 rounded-lg transition"
+                >
+                  Submit Message
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div
+            class="bg-green-600 text-white rounded-lg shadow-lg p-8 flex flex-col justify-center"
+          >
+            <h3 class="text-2xl font-semibold mb-4">Contact Information</h3>
+            <p class="mb-4 text-green-100">
+              Reach out to us directly for archival submissions, collaboration,
+              or general inquiries.
+            </p>
+
+            <div class="space-y-3 text-green-100">
+              <p>
+                📍 <span class="font-semibold">Address:</span><br />
+                Liberation War Archive Center, Dhaka, Bangladesh
+              </p>
+              <p>
+                📞 <span class="font-semibold">Phone:</span><br />
+                +880 1234 567890
+              </p>
+              <p>
+                ✉️ <span class="font-semibold">Email:</span><br />
+                info@liberationwararchive.org
+              </p>
+              <p>
+                🕓 <span class="font-semibold">Office Hours:</span><br />
+                Sunday – Thursday: 9:00 AM – 5:00 PM
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact section start -->
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-4 bg-green-800 text-white">
+      <aside>
+        <p>© 2025 Liberation War Archive — All rights reserved.</p>
+      </aside>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>

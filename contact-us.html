@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact US</title>
+
+    <!-- Tailwind CSS + DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 text-base-content">
+    <!-- Navbar -->
+    <header class="navbar bg-green-700 shadow-md">
+      <div class="navbar-start">
+        <a class="btn btn-ghost normal-case text-xl font-bold"
+          >Liberation War Archive</a
+        >
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="index.html" class="hover:text-primary">Home</a></li>
+          <li>
+            <a href="documents.html" class="hover:text-primary">Documents</a>
+          </li>
+          <li>
+            <a href="interviews.html" class="hover:text-primary">Interviews</a>
+          </li>
+          <li>
+            <a href="photographs.html" class="hover:text-primary"
+              >Photographs</a
+            >
+          </li>
+          <li>
+            <a href="contact-us.html" class="hover:text-primary menu-active"
+              >Contact Us</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="navbar-end lg:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-200 rounded-box w-52"
+          >
+            <li><a href="index.html" class="hover:text-primary">Home</a></li>
+            <li>
+              <a href="documents.html" class="hover:text-primary">Documents</a>
+            </li>
+            <li>
+              <a href="interviews.html" class="hover:text-primary"
+                >Interviews</a
+              >
+            </li>
+            <li>
+              <a href="photographs.html" class="hover:text-primary"
+                >Photographs</a
+              >
+            </li>
+            <li>
+              <a href="contact-us.html" class="hover:text-primary menu-active"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Post Header Section -->
+    <section
+      class="relative bg-cover bg-center h-64 flex items-center justify-center"
+      style="background-image: url('images/about.png')"
+    >
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Title Text -->
+      <h1
+        class="relative text-white text-4xl md:text-5xl font-bold text-center"
+      >
+        Contact
+      </h1>
+    </section>
+    <!-- Post Header Section end -->
+    <!-- contact section start -->
+    <section id="contact" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">Contact Us</h2>
+        <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+          We welcome inquiries, feedback, and contributions to the Liberation
+          War Archive. Please fill out the form below or reach out through the
+          provided contact details.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-10">
+          <!-- Contact Form -->
+          <div class="bg-white shadow-lg rounded-lg p-6">
+            <form enctype="multipart/form-data" class="space-y-5">
+              <!-- Name -->
+              <div>
+                <label
+                  for="name"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your full name"
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                />
+              </div>
+
+              <!-- Email -->
+              <div>
+                <label
+                  for="email"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                />
+              </div>
+
+              <!-- Subject -->
+              <div>
+                <label
+                  for="subject"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Subject</label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Subject of your message"
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                />
+              </div>
+
+              <!-- Message -->
+              <div>
+                <label
+                  for="message"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Message</label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-700 outline-none"
+                ></textarea>
+              </div>
+
+              <!-- File Upload -->
+              <div>
+                <label
+                  for="file"
+                  class="block text-sm font-semibold text-gray-700 mb-1"
+                  >Upload Files (optional)</label
+                >
+                <input
+                  type="file"
+                  id="file"
+                  name="file"
+                  class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm cursor-pointer file:mr-3 file:py-2 file:px-4 file:rounded file:border-0 file:text-sm file:font-semibold file:bg-green-600 file:text-white hover:file:bg-green-700"
+                />
+                <p class="text-xs text-gray-500 mt-1">
+                  You can upload documents or photographs to contribute to the
+                  archive.
+                </p>
+              </div>
+
+              <!-- Submit Button -->
+              <div>
+                <button
+                  type="submit"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 rounded-lg transition"
+                >
+                  Submit Message
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div
+            class="bg-green-600 text-white rounded-lg shadow-lg p-8 flex flex-col justify-center"
+          >
+            <h3 class="text-2xl font-semibold mb-4">Contact Information</h3>
+            <p class="mb-4 text-green-100">
+              Reach out to us directly for archival submissions, collaboration,
+              or general inquiries.
+            </p>
+
+            <div class="space-y-3 text-green-100">
+              <p>
+                📍 <span class="font-semibold">Address:</span><br />
+                Liberation War Archive Center, Dhaka, Bangladesh
+              </p>
+              <p>
+                📞 <span class="font-semibold">Phone:</span><br />
+                +880 1234 567890
+              </p>
+              <p>
+                ✉️ <span class="font-semibold">Email:</span><br />
+                info@liberationwararchive.org
+              </p>
+              <p>
+                🕓 <span class="font-semibold">Office Hours:</span><br />
+                Sunday – Thursday: 9:00 AM – 5:00 PM
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact section start -->
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-4 bg-green-800 text-white">
+      <aside>
+        <p>© 2025 Liberation War Archive — All rights reserved.</p>
+      </aside>
+    </footer>
+  </body>
+</html>

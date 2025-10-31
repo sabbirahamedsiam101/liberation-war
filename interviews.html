@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interviews</title>
+
+    <!-- Tailwind CSS + DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 text-base-content">
+    <!-- Navbar -->
+    <header class="navbar bg-green-700 shadow-md">
+      <div class="navbar-start">
+        <a class="btn btn-ghost normal-case text-xl font-bold"
+          >Liberation War Archive</a
+        >
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="index.html" class="hover:text-primary">Home</a></li>
+          <li>
+            <a href="documents.html" class="hover:text-primary">Documents</a>
+          </li>
+          <li>
+            <a href="interviews.html" class="hover:text-primary menu-active"
+              >Interviews</a
+            >
+          </li>
+          <li>
+            <a href="photographs.html" class="hover:text-primary"
+              >Photographs</a
+            >
+          </li>
+          <li>
+            <a href="contact-us.html" class="hover:text-primary">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+      <div class="navbar-end lg:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-200 rounded-box w-52"
+          >
+            <li><a href="index.html" class="hover:text-primary">Home</a></li>
+            <li>
+              <a href="documents.html" class="hover:text-primary">Documents</a>
+            </li>
+            <li>
+              <a href="interviews.html" class="hover:text-primary menu-active"
+                >Interviews</a
+              >
+            </li>
+            <li>
+              <a href="photographs.html" class="hover:text-primary"
+                >Photographs</a
+              >
+            </li>
+            <li>
+              <a href="contact-us.html" class="hover:text-primary"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- Post Header Section -->
+    <section
+      class="relative bg-cover bg-center h-64 flex items-center justify-center"
+      style="background-image: url('images/about.png')"
+    >
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Title Text -->
+      <h1
+        class="relative text-white text-4xl md:text-5xl font-bold text-center"
+      >
+        Interviews
+      </h1>
+    </section>
+    <!-- Post Header Section end -->
+
+    <!-- intervies section start -->
+    <section id="interviews" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">Interviews Archive</h2>
+        <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+          A collection of recorded interviews with freedom fighters, medical
+          volunteers, and citizens who experienced the Bangladesh Liberation War
+          firsthand. These testimonies preserve the memories and emotions of
+          1971.
+        </p>
+
+        <!-- Interview Cards Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Interview 1 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Col. (Retd) Shamsul Alam</h3>
+              <p class="text-sm text-gray-600">
+                Sector Commander, Mukti Bahini
+              </p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Recounts early resistance operations, leadership challenges, and
+                coordination with allied forces during the Liberation War.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 2 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Dr. Nilima Rahman</h3>
+              <p class="text-sm text-gray-600">Medical Volunteer, 1971</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Shares her experiences of providing aid to wounded civilians and
+                refugees during the war, highlighting women’s contributions.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 3 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Ayesha Begum</h3>
+              <p class="text-sm text-gray-600">War Witness, Dhaka</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Describes her family’s struggle during the Dhaka curfew and how
+                communities came together to protect one another.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 4 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/gHricAXRCn0"
+                title="1971 War for the Liberation of Bangladesh"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Lt. Faruq Ahmed</h3>
+              <p class="text-sm text-gray-600">Mukti Bahini Fighter</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Discusses field strategies and recounts key battles fought in
+                Sylhet sector during the Liberation War.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 5 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/9JK50h3ucyc"
+                title="The Bangladesh Liberation War"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Prof. Hasan Ali</h3>
+              <p class="text-sm text-gray-600">Historian</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Provides an academic reflection on the social and political
+                dynamics that shaped the independence movement of Bangladesh.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interview 6 -->
+          <article class="bg-white shadow rounded-lg overflow-hidden">
+            <div class="aspect-video">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                title="Major Khaled Mosharraf Interview"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-semibold">Major Khaled Mosharraf</h3>
+              <p class="text-sm text-gray-600">Freedom Fighter & Commander</p>
+              <p class="mt-3 text-gray-700 text-sm">
+                Talks about the tactical decisions and leadership
+                responsibilities during critical phases of the Liberation War.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- intervies section end -->
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-4 bg-green-800 text-white">
+      <aside>
+        <p>© 2025 Liberation War Archive — All rights reserved.</p>
+      </aside>
+    </footer>
+  </body>
+</html>

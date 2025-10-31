@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documents</title>
+
+    <!-- Tailwind CSS + DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 text-base-content">
+    <!-- Navbar -->
+    <header class="navbar bg-green-700 shadow-md">
+      <div class="navbar-start">
+        <a class="btn btn-ghost normal-case text-xl font-bold"
+          >Liberation War Archive</a
+        >
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="index.html" class="hover:text-primary">Home</a></li>
+          <li>
+            <a href="documents.html" class="hover:text-primary menu-active"
+              >Documents</a
+            >
+          </li>
+          <li>
+            <a href="interviews.html" class="hover:text-primary">Interviews</a>
+          </li>
+          <li>
+            <a href="photographs.html" class="hover:text-primary"
+              >Photographs</a
+            >
+          </li>
+          <li>
+            <a href="contact-us.html" class="hover:text-primary">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+      <div class="navbar-end lg:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-200 rounded-box w-52"
+          >
+            <li><a href="index.html" class="hover:text-primary">Home</a></li>
+            <li>
+              <a href="documents.html" class="hover:text-primary menu-active"
+                >Documents</a
+              >
+            </li>
+            <li>
+              <a href="interviews.html" class="hover:text-primary"
+                >Interviews</a
+              >
+            </li>
+            <li>
+              <a href="photographs.html" class="hover:text-primary"
+                >Photographs</a
+              >
+            </li>
+            <li>
+              <a href="contact-us.html" class="hover:text-primary"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Post Header Section -->
+    <section
+      class="relative bg-cover bg-center h-64 flex items-center justify-center"
+      style="background-image: url('images/about.png')"
+    >
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Title Text -->
+      <h1
+        class="relative text-white text-4xl md:text-5xl font-bold text-center"
+      >
+        Documents
+      </h1>
+    </section>
+    <!-- Post Header Section end -->
+
+    <!-- document section start -->
+    <section id="documents" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">
+          Historical Documents
+        </h2>
+        <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
+          Static catalog of documents related to the Liberation War. Click a
+          category to filter, then click a document to see details.
+        </p>
+
+        <div class="gap-6">
+          <!-- Categories (top) -->
+          <div class="bg-white p-4 rounded shadow-sm flex justify-center">
+            <ul id="categoryList" class="flex align-items-center">
+              <li>
+                <button
+                  data-cat="all"
+                  class="w-full text-left px-3 py-2 rounded bg-green-600 text-white"
+                >
+                  All
+                </button>
+              </li>
+              <li>
+                <button
+                  data-cat="treaty"
+                  class="w-full text-left px-3 py-2 rounded hover:bg-green-50"
+                >
+                  Treaties
+                </button>
+              </li>
+              <li>
+                <button
+                  data-cat="declaration"
+                  class="w-full text-left px-3 py-2 rounded hover:bg-green-50"
+                >
+                  Declarations
+                </button>
+              </li>
+              <li>
+                <button
+                  data-cat="correspondence"
+                  class="w-full text-left px-3 py-2 rounded hover:bg-indigo-50"
+                >
+                  Correspondence
+                </button>
+              </li>
+            </ul>
+          </div>
+          <!-- Document list (bottom) -->
+          <div class="mt-10">
+            <div id="docsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <!-- Document cards: use data-type to filter and data-* for details -->
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="treaty"
+                data-title="Indo-Bangladesh Friendship Treaty"
+                data-desc="Signed in 1972, it established cooperation and mutual support between India and Bangladesh."
+                data-pub="Ministry of Foreign Affairs, 1972"
+                data-source="National Archives of Bangladesh"
+              >
+                <h4 class="font-semibold text-lg">Geneva Agreement Draft</h4>
+                <p class="text-sm text-gray-600 mt-2">Declaration — 1961</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="treaty"
+                data-title="Geneva Agreement Draft"
+                data-desc="Draft outlining humanitarian support and post-war relief proposed to international bodies."
+                data-pub="Geneva Conference Records, 1972"
+                data-source="UN Historical Collection"
+              >
+                <h4 class="font-semibold text-lg">Geneva Agreement Draft</h4>
+                <p class="text-sm text-gray-600 mt-2">Treaty (Draft) — 1972</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="declaration"
+                data-title="Proclamation of Independence"
+                data-desc="Issued on March 26, 1971, announcing Bangladesh’s independence from Pakistan."
+                data-pub="Mujibnagar Government, 1971"
+                data-source="Liberation War Museum Archives"
+              >
+                <h4 class="font-semibold text-lg">
+                  Field Command Correspondence
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Declaration — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="declaration"
+                data-title="Mujibnagar Declaration"
+                data-desc="Statement establishing the provisional government of Bangladesh during the war."
+                data-pub="Mujibnagar Secretariat, 1971"
+                data-source="National Library of Bangladesh"
+              >
+                <h4 class="font-semibold text-lg">
+                  Field Command Correspondence
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Declaration — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="correspondence"
+                data-title="Letter from Tajuddin Ahmad to Indira Gandhi"
+                data-desc="A communication seeking international assistance and diplomatic recognition for Bangladesh."
+                data-pub="Mujibnagar Government Records, 1971"
+                data-source="Indian National Archives"
+              >
+                <h4 class="font-semibold text-lg">
+                  Letter: Tajuddin Ahmad → Indira Gandhi
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Correspondence — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+
+              <article
+                class="doc-card bg-white p-4 rounded shadow"
+                data-type="correspondence"
+                data-title="Field Command Correspondence"
+                data-desc="Exchange of strategic reports among Mukti Bahini commanders during the war effort."
+                data-pub="Sector Command Records, 1971"
+                data-source="Bangladesh War Records Division"
+              >
+                <h4 class="font-semibold text-lg">
+                  Field Command Correspondence
+                </h4>
+                <p class="text-sm text-gray-600 mt-2">Correspondence — 1971</p>
+                <button
+                  class="mt-3 text-sm text-indigo-600 hover:underline view-btn"
+                >
+                  View Details
+                </button>
+                <a
+                  href="https://en.wikipedia.org/wiki/Special:Search?go=Go&search=libaretion+war+in+bangladesh&ns0=1"
+                  target="_blank"
+                  class="mt-3 text-sm text-green-600 hover:underline ml-4"
+                  >Source Link</a
+                >
+              </article>
+            </div>
+
+            <!-- Detail panel -->
+            <div
+              id="detailPanel"
+              class="mt-6 bg-white p-5 rounded shadow hidden"
+            >
+              <h4 id="detailTitle" class="font-semibold text-lg"></h4>
+              <p id="detailDesc" class="text-gray-700 mb-3"></p>
+              <p class="text-sm text-gray-600">
+                <strong>Publication:</strong> <span id="detailPub"></span>
+              </p>
+              <p class="text-sm text-gray-600">
+                <strong>Source:</strong> <span id="detailSource"></span>
+              </p>
+              <div class="mt-4">
+                <button
+                  id="closeDetail"
+                  class="px-3 py-1 rounded bg-gray-100 hover:bg-gray-200"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- document section end -->
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-4 bg-green-800 text-white">
+      <aside>
+        <p>© 2025 Liberation War Archive — All rights reserved.</p>
+      </aside>
+    </footer>
+  </body>
+</html>

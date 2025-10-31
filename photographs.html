@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photographs</title>
+
+    <!-- Tailwind CSS + DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 text-base-content">
+    <!-- Navbar -->
+    <header class="navbar bg-green-700 shadow-md">
+      <div class="navbar-start">
+        <a class="btn btn-ghost normal-case text-xl font-bold"
+          >Liberation War Archive</a
+        >
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="index.html" class="hover:text-primary">Home</a></li>
+          <li>
+            <a href="documents.html" class="hover:text-primary">Documents</a>
+          </li>
+          <li>
+            <a href="interviews.html" class="hover:text-primary">Interviews</a>
+          </li>
+          <li>
+            <a href="photographs.html" class="hover:text-primary menu-active"
+              >Photographs</a
+            >
+          </li>
+          <li>
+            <a href="contact-us.html" class="hover:text-primary">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+      <div class="navbar-end lg:hidden">
+        <div class="dropdown dropdown-end">
+          <label tabindex="0" class="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-200 rounded-box w-52"
+          >
+            <li><a href="index.html" class="hover:text-primary">Home</a></li>
+            <li>
+              <a href="documents.html" class="hover:text-primary">Documents</a>
+            </li>
+            <li>
+              <a href="interviews.html" class="hover:text-primary"
+                >Interviews</a
+              >
+            </li>
+            <li>
+              <a href="photographs.html" class="hover:text-primary menu-active"
+                >Photographs</a
+              >
+            </li>
+            <li>
+              <a href="contact-us.html" class="hover:text-primary"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Post Header Section -->
+    <section
+      class="relative bg-cover bg-center h-64 flex items-center justify-center"
+      style="background-image: url('images/about.png')"
+    >
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Title Text -->
+      <h1
+        class="relative text-white text-4xl md:text-5xl font-bold text-center"
+      >
+        Photographs
+      </h1>
+    </section>
+    <!-- Post Header Section end -->
+
+    <!-- photograp section start -->
+    <section id="photographs" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-6">Photographs Gallery</h2>
+        <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
+          A curated collection of photographs capturing the spirit, struggle,
+          and resilience of the people during the Bangladesh Liberation War of
+          1971.
+        </p>
+
+        <!-- Gallery Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Photo 1 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-1.png"
+                alt="Mukti Bahini fighters preparing for battle"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-indigo-100 text-indigo-700 px-2 py-1 rounded"
+                >Event</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Mukti Bahini Fighters</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Freedom fighters preparing for battle, 1971.
+              </p>
+              <a
+                href="/images/gallery-1.png"
+                download
+                target="_blank"
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 2 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-2.png"
+                alt="Refugee camp in India during 1971"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded"
+                >Location</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Refugee Camp in India</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Bangladeshi refugees seeking shelter across the border.
+              </p>
+              <a
+                href="/images/gallery-2.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 3 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-3.png"
+                alt="Proclamation of Independence document"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-yellow-100 text-yellow-700 px-2 py-1 rounded"
+                >Theme</span
+              >
+              <h3 class="text-lg font-semibold mt-2">
+                Proclamation of Independence
+              </h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Official document announcing Bangladesh's independence.
+              </p>
+              <a
+                href="/images/gallery-3.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 4 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-4.png"
+                alt="Aftermath of war in Dhaka"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs bg-red-100 text-red-700 px-2 py-1 rounded"
+                >Event</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Aftermath in Dhaka</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Scenes of devastation and recovery after the war ended.
+              </p>
+              <a
+                href="/images/gallery-4.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 5 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-5.png"
+                alt="Public march in 1971"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded"
+                >Theme</span
+              >
+              <h3 class="text-lg font-semibold mt-2">March for Freedom</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Mass movement showing unity and determination before
+                independence.
+              </p>
+              <a
+                href="/images/gallery-5.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+
+          <!-- Photo 6 -->
+          <div class="bg-gray-50 shadow rounded-lg overflow-hidden group">
+            <div class="overflow-hidden">
+              <img
+                src="/images/gallery-6.png"
+                alt="Flag hoisting in 1971"
+                class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              />
+            </div>
+            <div class="p-4">
+              <span
+                class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded"
+                >Location</span
+              >
+              <h3 class="text-lg font-semibold mt-2">Flag Hoisting Ceremony</h3>
+              <p class="text-sm text-gray-600 mt-1">
+                Raising the national flag after the declaration of independence.
+              </p>
+              <a
+                href="/images/gallery-6.png"
+                download
+                class="inline-block mt-3 text-sm text-indigo-600 hover:underline"
+              >
+                ⬇ Download
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- photograp section end -->
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-4 bg-green-800 text-white">
+      <aside>
+        <p>© 2025 Liberation War Archive — All rights reserved.</p>
+      </aside>
+    </footer>
+  </body>
+</html>
